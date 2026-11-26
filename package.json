@@ -1,0 +1,42 @@
+{
+  "name": "@local/dsh-tencent-docs-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Connects the five Tencent Docs MCP services to DeepSeek Harness so the agent can create, read, and edit Tencent Docs online.",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-bundle",
+    "mcp",
+    "tencent-docs",
+    "docs.qq.com"
+  ],
+  "homepage": "https://github.com/15777959080qq-lang/dsh-tencent-docs-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/15777959080qq-lang/dsh-tencent-docs-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/15777959080qq-lang/dsh-tencent-docs-mcp/issues"
+  },
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

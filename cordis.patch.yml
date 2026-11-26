@@ -1,0 +1,67 @@
+# Tencent Docs MCP bundle.
+#
+# Five personal-edition endpoints share one token. The token comes from the
+# TENCENT_DOCS_TOKEN environment variable, which is all the Loader expression
+# context can read reliably (`require` is not in scope). `takeToken` is applied in
+# the Worker; an empty value yields an empty header and only breaks these rows
+# (`failOnStartupError: false`), never the whole profile.
+- insert:
+    - id: tdoc-mcp-docs
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: tencent-docs
+        transport: streamable-http
+        url: https://docs.qq.com/openapi/mcp
+        headers:
+          Authorization: !!js '(process.env.TENCENT_DOCS_TOKEN || "").trim()'
+        failOnStartupError: false
+        startupTimeoutMs: 30000
+        toolCallTimeoutMs: 60000
+
+    - id: tdoc-mcp-slide
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: tencent-slide
+        transport: streamable-http
+        url: https://docs.qq.com/api/v6/slide/mcp
+        headers:
+          Authorization: !!js '(process.env.TENCENT_DOCS_TOKEN || "").trim()'
+        failOnStartupError: false
+        startupTimeoutMs: 30000
+        toolCallTimeoutMs: 60000
+
+    - id: tdoc-mcp-doc
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: tencent-doc
+        transport: streamable-http
+        url: https://docs.qq.com/api/v6/doc/mcp
+        headers:
+          Authorization: !!js '(process.env.TENCENT_DOCS_TOKEN || "").trim()'
+        failOnStartupError: false
+        startupTimeoutMs: 30000
+        toolCallTimeoutMs: 60000
+
+    - id: tdoc-mcp-sheet
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: tencent-sheet
+        transport: streamable-http
+        url: https://docs.qq.com/api/v6/sheet/mcp
+        headers:
+          Authorization: !!js '(process.env.TENCENT_DOCS_TOKEN || "").trim()'
+        failOnStartupError: false
+        startupTimeoutMs: 30000
+        toolCallTimeoutMs: 60000
+
+    - id: tdoc-mcp-form
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: tencent-form
+        transport: streamable-http
+        url: https://docs.qq.com/api/v6/form/mcp
+        headers:
+          Authorization: !!js '(process.env.TENCENT_DOCS_TOKEN || "").trim()'
+        failOnStartupError: false
+        startupTimeoutMs: 30000
+        toolCallTimeoutMs: 60000

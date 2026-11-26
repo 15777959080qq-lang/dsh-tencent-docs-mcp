@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "腾讯文档",
+    "description": "接入腾讯文档的五个 MCP 服务（智能文档、幻灯片、Word、表格、收集表），让 Agent 可以创建、读取、搜索与编辑在线腾讯文档。具体路由与接口细节走 tencent-docs 技能。需要 TENCENT_DOCS_TOKEN，优先读环境变量，其次读 ~/.dsh/tencent-docs-token.txt；Token 缺失或过期时只是这些工具调用失败，不影响 Harness 其余部分。关闭插件后所有 mcp__tencent-* 工具消失。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

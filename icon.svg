@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="tdIconDoc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4C90F7"/>
+      <stop offset="1" stop-color="#1F6FE5"/>
+    </linearGradient>
+  </defs>
+  <path d="M8 7.5A2.5 2.5 0 0 1 10.5 5h9.2L25 10.3v16.2A2.5 2.5 0 0 1 22.5 29h-12A2.5 2.5 0 0 1 8 26.5z"
+        fill="none" stroke="url(#tdIconDoc)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M19.5 5v4.2a1.1 1.1 0 0 0 1.1 1.1h4.2"
+        fill="none" stroke="url(#tdIconDoc)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M12 15.5h7M12 19.5h7M12 23.5h4.5"
+        fill="none" stroke="#6FA8F5" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="27.5" cy="26.5" r="3.6" fill="none" stroke="#1F6FE5" stroke-width="2"/>
+  <circle cx="27.5" cy="26.5" r="1.2" fill="#1F6FE5"/>
+</svg>

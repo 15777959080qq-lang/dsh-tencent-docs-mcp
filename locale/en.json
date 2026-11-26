@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Tencent Docs",
+    "description": "Connects the five Tencent Docs MCP services (documents, slides, Word, sheets, forms) so the agent can create, read, search, and edit online Tencent Docs. Use the tencent-docs skill for routing and API details. Requires TENCENT_DOCS_TOKEN, read from the environment or ~/.dsh/tencent-docs-token.txt; when it is missing or expired the tool calls fail while the rest of the harness keeps running. Turning the plugin off removes all mcp__tencent-* tools.",
+    "detail": "docs/DETAIL.md"
+  }
+}

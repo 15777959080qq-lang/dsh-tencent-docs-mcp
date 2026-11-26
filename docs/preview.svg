@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <defs>
+    <linearGradient id="pvDocGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4C90F7"/>
+      <stop offset="1" stop-color="#1F6FE5"/>
+    </linearGradient>
+    <linearGradient id="pvHubGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4F7FC"/>
+      <stop offset="1" stop-color="#E4EBF7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Tencent Docs card -->
+  <rect x="56" y="78" width="132" height="144" rx="14" fill="#FFFFFF" stroke="#C9D8F2" stroke-width="2"/>
+  <rect x="56" y="78" width="132" height="144" rx="14" fill="url(#pvDocGrad)" opacity="0.06"/>
+  <path d="M84 108h76M84 128h76M84 148h52" stroke="#1F6FE5" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+  <path d="M84 176h44" stroke="#6FA8F5" stroke-width="6" stroke-linecap="round"/>
+  <path d="M84 198h60" stroke="#6FA8F5" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+  <rect x="152" y="92" width="20" height="20" rx="5" fill="none" stroke="#4C90F7" stroke-width="3"/>
+
+  <!-- Five service connectors -->
+  <path d="M188 112C260 112 300 84 372 84" fill="none" stroke="#4C90F7" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+  <path d="M188 132C260 132 300 116 372 116" fill="none" stroke="#4C90F7" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+  <path d="M188 152C260 152 300 150 372 150" fill="none" stroke="#4C90F7" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+  <path d="M188 176C260 176 300 184 372 184" fill="none" stroke="#6FA8F5" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+  <path d="M188 198C260 198 300 216 372 216" fill="none" stroke="#6FA8F5" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+
+  <circle cx="210" cy="112" r="6" fill="#FFFFFF" stroke="#4C90F7" stroke-width="3"/>
+  <circle cx="210" cy="132" r="6" fill="#FFFFFF" stroke="#4C90F7" stroke-width="3"/>
+  <circle cx="210" cy="152" r="6" fill="#FFFFFF" stroke="#4C90F7" stroke-width="3"/>
+  <circle cx="210" cy="176" r="6" fill="#FFFFFF" stroke="#6FA8F5" stroke-width="3"/>
+  <circle cx="210" cy="198" r="6" fill="#FFFFFF" stroke="#6FA8F5" stroke-width="3"/>
+
+  <!-- Harness panel -->
+  <rect x="372" y="56" width="212" height="188" rx="16" fill="url(#pvHubGrad)" stroke="#B9CBE8" stroke-width="2"/>
+  <rect x="372" y="56" width="212" height="36" rx="16" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="394" cy="74" r="5" fill="#1F6FE5"/>
+  <circle cx="412" cy="74" r="5" fill="#8FB6EE"/>
+  <circle cx="430" cy="74" r="5" fill="#C9DAF4"/>
+  <rect x="396" y="112" width="164" height="14" rx="7" fill="#FFFFFF" stroke="#C9D8F2" stroke-width="2"/>
+  <rect x="396" y="146" width="120" height="14" rx="7" fill="#FFFFFF" stroke="#C9D8F2" stroke-width="2"/>
+  <rect x="396" y="180" width="144" height="14" rx="7" fill="#FFFFFF" stroke="#C9D8F2" stroke-width="2"/>
+  <rect x="396" y="214" width="96" height="14" rx="7" fill="#FFFFFF" stroke="#C9D8F2" stroke-width="2"/>
+
+  <!-- Tool call badge -->
+  <circle cx="560" cy="74" r="14" fill="#1F6FE5"/>
+  <path d="M554 74l4.5 4.5 8-8" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
